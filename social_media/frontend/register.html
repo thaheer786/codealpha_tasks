@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account · SocialConnect</title>
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/auth.css" />
+  </head>
+  <body data-page="register">
+    <div class="auth-page">
+      <section class="auth-showcase">
+        <a href="/login.html" class="auth-brand">
+          <img src="/assets/logo.svg" alt="SocialConnect logo" />
+          <span>SocialConnect</span>
+        </a>
+
+        <div class="auth-hero">
+          <h1>Join a focused community of builders and creators.</h1>
+          <p>
+            Create your personal profile, share stories with #hashtags, follow inspiring voices,
+            and stay updated with real-time notifications.
+          </p>
+          <div class="auth-highlights">
+            <div class="auth-highlight-item">
+              <i data-lucide="user-check"></i>
+              <span>Customizable profile with avatar & cover banner</span>
+            </div>
+            <div class="auth-highlight-item">
+              <i data-lucide="bookmark"></i>
+              <span>Save favorite posts privately to your bookmarks</span>
+            </div>
+            <div class="auth-highlight-item">
+              <i data-lucide="compass"></i>
+              <span>Discover popular posts and trending tags in Explore</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="font-size:0.84rem;color:rgba(255,255,255,0.72);">
+          CodeAlpha Full Stack Development Internship · Task 2
+        </div>
+      </section>
+
+      <main class="auth-form-panel">
+        <div class="auth-card">
+          <div class="auth-card-header">
+            <h2>Create account</h2>
+            <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme">
+              <i data-lucide="moon"></i>
+            </button>
+          </div>
+          <p class="auth-subtitle">Get started with SocialConnect in seconds</p>
+
+          <div id="auth-alert" class="auth-alert hidden" role="alert"></div>
+
+          <form id="register-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="fullName">Full Name</label>
+              <input
+                id="fullName"
+                name="fullName"
+                type="text"
+                class="form-control"
+                placeholder="Jane Doe"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="username">Username</label>
+              <input
+                id="username"
+                name="username"
+                type="text"
+                class="form-control"
+                placeholder="jane_doe"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                class="form-control"
+                placeholder="jane@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="password">Password</label>
+              <div class="password-field-wrap">
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  class="form-control"
+                  placeholder="Minimum 8 characters"
+                  autocomplete="new-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="password-toggle-btn"
+                  data-toggle-password="password"
+                  aria-label="Show or hide password"
+                >
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+              <div class="strength-meter">
+                <div class="strength-bar-track">
+                  <div id="strength-bar-fill" class="strength-bar-fill"></div>
+                </div>
+                <span id="strength-label" class="strength-label">
+                  Use at least 8 characters with letters and numbers
+                </span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="confirmPassword">Confirm Password</label>
+              <div class="password-field-wrap">
+                <input
+                  id="confirmPassword"
+                  name="confirmPassword"
+                  type="password"
+                  class="form-control"
+                  placeholder="Re-enter your password"
+                  autocomplete="new-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="password-toggle-btn"
+                  data-toggle-password="confirmPassword"
+                  aria-label="Show or hide confirm password"
+                >
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary auth-submit-btn">Create Account</button>
+          </form>
+
+          <p class="auth-switch">
+            Already have an account? <a href="/login.html">Sign in</a>
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script src="/vendor/lucide/lucide.min.js"></script>
+    <script type="module" src="/js/auth.js"></script>
+  </body>
+</html>

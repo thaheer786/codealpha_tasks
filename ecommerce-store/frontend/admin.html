@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | NovaCart</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="page-header">
+      <div class="container" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
+        <div>
+          <h1>Admin Dashboard</h1>
+          <p>Manage store inventory, products, and customer orders.</p>
+        </div>
+        <button type="button" class="btn btn-primary" id="open-add-product-btn" style="display:none;">
+          + Add New Product
+        </button>
+      </div>
+    </div>
+
+    <section class="section" style="padding-top:32px;">
+      <div class="container" id="admin-root"></div>
+    </section>
+  </main>
+
+  <!-- Product Create/Edit Modal -->
+  <div class="modal-backdrop" id="product-modal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="product-modal-title">Add New Product</h2>
+        <button type="button" class="modal-close" id="product-modal-close">&times;</button>
+      </div>
+      <div id="product-form-error" class="alert alert-error" style="display:none;"></div>
+      <form id="product-form">
+        <input type="hidden" id="prod-id" />
+        <div class="form-group">
+          <label for="prod-name" class="form-label">Product Name</label>
+          <input type="text" id="prod-name" class="form-control" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prod-category" class="form-label">Category</label>
+            <input type="text" id="prod-category" class="form-control" placeholder="e.g., Electronics" required />
+          </div>
+          <div class="form-group">
+            <label for="prod-price" class="form-label">Price ($)</label>
+            <input type="number" id="prod-price" class="form-control" step="0.01" min="0" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prod-stock" class="form-label">Stock Quantity</label>
+            <input type="number" id="prod-stock" class="form-control" step="1" min="0" required />
+          </div>
+          <div class="form-group">
+            <label for="prod-image" class="form-label">Image URL or Path</label>
+            <input type="text" id="prod-image" class="form-control" placeholder="/assets/images/products/headphones.svg" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="prod-description" class="form-label">Description</label>
+          <textarea id="prod-description" class="form-control" rows="3" required></textarea>
+        </div>
+        <div class="form-group" style="display:flex;align-items:center;gap:8px;">
+          <input type="checkbox" id="prod-featured" style="width:18px;height:18px;" />
+          <label for="prod-featured" style="font-weight:600;font-size:0.92rem;">Feature on Home Page</label>
+        </div>
+        <div style="display:flex;gap:10px;justify-content:flex-end;">
+          <button type="button" class="btn btn-secondary" id="product-modal-cancel">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="product-save-btn">Save Product</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

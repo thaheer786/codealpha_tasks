@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | NovaCart</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="section" style="padding-top:32px;">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="products.html">Products</a>
+        <span>/</span>
+        <span id="breadcrumb-product">Product Details</span>
+      </nav>
+
+      <div id="details-error" class="alert alert-error" style="display:none;"></div>
+      <div id="product-details-container">
+        <div class="details-grid">
+          <div class="skeleton" style="height:400px;"></div>
+          <div>
+            <div class="skeleton" style="height:28px;width:120px;margin-bottom:14px;"></div>
+            <div class="skeleton" style="height:42px;width:80%;margin-bottom:14px;"></div>
+            <div class="skeleton" style="height:36px;width:140px;margin-bottom:20px;"></div>
+            <div class="skeleton" style="height:120px;width:100%;margin-bottom:24px;"></div>
+            <div class="skeleton" style="height:46px;width:240px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <section style="margin-top:56px;" id="related-section" hidden>
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">You Might Also Like</h2>
+            <p class="section-subtitle">More products from this category.</p>
+          </div>
+        </div>
+        <div class="product-grid" id="related-products-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/product-details.js"></script>
+</body>
+</html>

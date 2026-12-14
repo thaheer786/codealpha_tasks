@@ -1,0 +1,248 @@
+@media (max-width: 1120px) {
+  .app-shell {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .left-sidebar {
+    align-items: center;
+    padding-right: 12px;
+  }
+
+  .brand-name,
+  .nav-label,
+  .sidebar-user-meta,
+  .sidebar-cta-label {
+    display: none;
+  }
+
+  .nav-item {
+    justify-content: center;
+    padding: 12px;
+  }
+
+  .nav-badge {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    font-size: 0.65rem;
+  }
+
+  .sidebar-cta {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+
+  .sidebar-actions-row {
+    flex-direction: column;
+  }
+
+  .right-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    display: block;
+    padding: 64px 12px 86px;
+  }
+
+  .left-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 265px;
+    background-color: var(--bg-surface);
+    z-index: 95;
+    padding: 20px 16px;
+    align-items: stretch;
+    transform: translateX(-105%);
+    transition: transform 0.25s ease;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .left-sidebar.drawer-open {
+    transform: translateX(0);
+  }
+
+  .left-sidebar .brand-name,
+  .left-sidebar .nav-label,
+  .left-sidebar .sidebar-user-meta,
+  .left-sidebar .sidebar-cta-label {
+    display: inline-block;
+  }
+
+  .left-sidebar .nav-item {
+    justify-content: flex-start;
+    padding: 11px 14px;
+  }
+
+  .left-sidebar .nav-badge {
+    position: static;
+    margin-left: auto;
+  }
+
+  .left-sidebar .sidebar-cta {
+    width: 100%;
+    height: auto;
+    padding: 10px 18px;
+  }
+
+  .left-sidebar .sidebar-actions-row {
+    flex-direction: row;
+  }
+
+  .mobile-drawer-backdrop.open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background-color: var(--bg-overlay);
+    z-index: 90;
+  }
+
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 58px;
+    padding: 0 14px;
+    background-color: var(--bg-surface);
+    border-bottom: 1px solid var(--border-color);
+    z-index: 80;
+  }
+
+  .mobile-header-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: 800;
+    font-size: 1.05rem;
+  }
+
+  .mobile-header-brand img {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+  }
+
+  .mobile-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .mobile-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 62px;
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-color);
+    z-index: 80;
+  }
+
+  .mobile-nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    position: relative;
+  }
+
+  .mobile-nav-link svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .mobile-nav-link.active {
+    color: var(--accent);
+  }
+
+  .mobile-nav-badge {
+    position: absolute;
+    top: 6px;
+    right: calc(50% - 18px);
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: var(--radius-full);
+    background-color: var(--accent);
+    color: #ffffff;
+    font-size: 0.62rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mobile-fab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    right: 18px;
+    bottom: 78px;
+    width: 54px;
+    height: 54px;
+    border-radius: var(--radius-full);
+    background-color: var(--accent);
+    color: #ffffff;
+    box-shadow: var(--shadow-lg);
+    z-index: 85;
+  }
+
+  .mobile-fab svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .main-column {
+    padding: 8px 0 18px;
+  }
+
+  .page-header {
+    padding: 12px 14px;
+  }
+
+  .post-card {
+    padding: 14px;
+  }
+
+  .profile-cover {
+    height: 140px;
+  }
+
+  .avatar-lg {
+    width: 78px;
+    height: 78px;
+    font-size: 1.5rem;
+  }
+
+  .profile-top-row {
+    margin-top: -38px;
+  }
+
+  .toast-container {
+    top: 68px;
+    right: 12px;
+    left: 12px;
+    max-width: none;
+  }
+}

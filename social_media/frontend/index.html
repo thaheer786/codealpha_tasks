@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home · SocialConnect</title>
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body data-page="feed">
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+      <button type="button" id="mobile-menu-btn" class="icon-btn" aria-label="Open menu">
+        <i data-lucide="menu"></i>
+      </button>
+      <a href="/" class="mobile-header-brand">
+        <img src="/assets/logo.svg" alt="SocialConnect" />
+        <span>SocialConnect</span>
+      </a>
+      <div class="mobile-header-actions">
+        <a href="/explore.html" class="icon-btn" aria-label="Explore">
+          <i data-lucide="search"></i>
+        </a>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme">
+          <i data-lucide="moon"></i>
+        </button>
+      </div>
+    </header>
+    <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop"></div>
+
+    <div class="app-shell">
+      <!-- Left Sidebar -->
+      <aside class="left-sidebar">
+        <div>
+          <a href="/" class="brand-link">
+            <img class="brand-logo" src="/assets/logo.svg" alt="SocialConnect logo" />
+            <span class="brand-name">SocialConnect</span>
+          </a>
+
+          <nav class="sidebar-nav" aria-label="Primary Navigation">
+            <a href="/" class="nav-item active">
+              <i data-lucide="home"></i>
+              <span class="nav-label">Home</span>
+            </a>
+            <a href="/explore.html" class="nav-item">
+              <i data-lucide="compass"></i>
+              <span class="nav-label">Explore</span>
+            </a>
+            <a href="/notifications.html" class="nav-item">
+              <i data-lucide="bell"></i>
+              <span class="nav-label">Notifications</span>
+              <span class="nav-badge hidden" data-unread-badge></span>
+            </a>
+            <a href="/bookmarks.html" class="nav-item">
+              <i data-lucide="bookmark"></i>
+              <span class="nav-label">Bookmarks</span>
+            </a>
+            <a href="/profile.html" class="nav-item" data-my-profile-link>
+              <i data-lucide="user"></i>
+              <span class="nav-label">Profile</span>
+            </a>
+            <a href="/settings.html" class="nav-item">
+              <i data-lucide="settings"></i>
+              <span class="nav-label">Settings</span>
+            </a>
+          </nav>
+
+          <button type="button" class="btn btn-primary sidebar-cta" data-open-create-post>
+            <i data-lucide="plus"></i>
+            <span class="sidebar-cta-label">Create Post</span>
+          </button>
+        </div>
+
+        <div class="sidebar-footer">
+          <a id="sidebar-user-chip" href="/profile.html" class="sidebar-user-chip"></a>
+          <div class="sidebar-actions-row">
+            <button type="button" class="btn btn-ghost btn-sm" data-theme-toggle style="flex:1;">
+              <i data-lucide="moon"></i>
+              <span class="nav-label" data-theme-label>Light Mode</span>
+            </button>
+            <button type="button" class="btn btn-ghost btn-sm" data-logout-btn aria-label="Logout" style="color:var(--danger);">
+              <i data-lucide="log-out"></i>
+              <span class="nav-label">Logout</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Center Feed Section -->
+      <main class="main-column">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Home Feed</h1>
+            <p class="page-subtitle">Latest posts from you and people you follow</p>
+          </div>
+          <a href="/explore.html" class="btn btn-secondary btn-sm">
+            <i data-lucide="sparkles"></i> Explore
+          </a>
+        </div>
+
+        <!-- Inline Create Post Composer -->
+        <section class="composer-card" aria-label="Create a post">
+          <form id="inline-composer-form">
+            <div class="composer-row">
+              <div id="composer-avatar"></div>
+              <div class="composer-body">
+                <textarea
+                  id="composer-content"
+                  class="composer-textarea"
+                  maxlength="2000"
+                  placeholder="What's on your mind? Use #hashtags to tag topics..."
+                ></textarea>
+
+                <div id="composer-preview-box" class="image-preview-box hidden">
+                  <img id="composer-preview-img" src="" alt="Selected post preview" />
+                  <button type="button" id="composer-remove-preview" class="remove-preview-btn" aria-label="Remove image">
+                    <i data-lucide="x"></i>
+                  </button>
+                </div>
+
+                <div class="composer-toolbar">
+                  <div class="composer-tools">
+                    <label class="btn btn-ghost btn-sm" style="cursor:pointer;">
+                      <i data-lucide="image"></i>
+                      <span>Photo</span>
+                      <input type="file" id="composer-image-input" accept="image/jpeg,image/png,image/webp,image/gif" hidden />
+                    </label>
+                  </div>
+                  <div class="composer-right">
+                    <span id="composer-char-count" class="char-counter">0/2000</span>
+                    <button type="submit" id="composer-submit-btn" class="btn btn-primary btn-sm">
+                      Post
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <section id="feed-list" class="feed-list" aria-live="polite"></section>
+
+        <div class="load-more-wrap">
+          <button type="button" id="load-more-btn" class="btn btn-secondary hidden">Load more posts</button>
+        </div>
+        <div id="scroll-sentinel" style="height:10px;"></div>
+      </main>
+
+      <!-- Right Sidebar -->
+      <aside class="right-sidebar">
+        <div class="widget-card">
+          <div class="search-input-wrap">
+            <i data-lucide="search"></i>
+            <input
+              type="search"
+              id="sidebar-user-search"
+              class="search-input"
+              placeholder="Search users..."
+              aria-label="Search users"
+            />
+          </div>
+          <div id="sidebar-search-results" class="search-dropdown hidden"></div>
+        </div>
+
+        <div class="widget-card">
+          <div class="widget-header">
+            <h2 class="widget-title">Suggested Users</h2>
+            <a href="/explore.html" style="font-size:0.8rem;color:var(--accent);font-weight:600;">See all</a>
+          </div>
+          <div id="suggested-users-list"></div>
+        </div>
+
+        <div class="widget-card">
+          <div class="widget-header">
+            <h2 class="widget-title">Trending Hashtags</h2>
+          </div>
+          <div id="trending-hashtags-list" class="hashtag-list"></div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Mobile FAB & Bottom Navigation -->
+    <button type="button" class="mobile-fab" data-open-create-post aria-label="Create post">
+      <i data-lucide="plus"></i>
+    </button>
+
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+      <a href="/" class="mobile-nav-link active">
+        <i data-lucide="home"></i>
+        <span>Home</span>
+      </a>
+      <a href="/explore.html" class="mobile-nav-link">
+        <i data-lucide="compass"></i>
+        <span>Explore</span>
+      </a>
+      <a href="/notifications.html" class="mobile-nav-link">
+        <i data-lucide="bell"></i>
+        <span class="mobile-nav-badge hidden" data-unread-badge></span>
+        <span>Alerts</span>
+      </a>
+      <a href="/bookmarks.html" class="mobile-nav-link">
+        <i data-lucide="bookmark"></i>
+        <span>Saved</span>
+      </a>
+      <a href="/profile.html" class="mobile-nav-link" data-my-profile-link>
+        <i data-lucide="user"></i>
+        <span>Profile</span>
+      </a>
+    </nav>
+
+    <script src="/vendor/lucide/lucide.min.js"></script>
+    <script type="module" src="/js/feed.js"></script>
+  </body>
+</html>

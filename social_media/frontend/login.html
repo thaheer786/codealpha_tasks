@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In · SocialConnect</title>
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/auth.css" />
+  </head>
+  <body data-page="login">
+    <div class="auth-page">
+      <section class="auth-showcase">
+        <a href="/login.html" class="auth-brand">
+          <img src="/assets/logo.svg" alt="SocialConnect logo" />
+          <span>SocialConnect</span>
+        </a>
+
+        <div class="auth-hero">
+          <h1>Meaningful conversations, shared in real time.</h1>
+          <p>
+            Connect with creators, engineers, and designers. Share updates with rich media,
+            explore trending topics, and curate your personal feed.
+          </p>
+          <div class="auth-highlights">
+            <div class="auth-highlight-item">
+              <i data-lucide="sparkles"></i>
+              <span>Clean chronological feed from people you follow</span>
+            </div>
+            <div class="auth-highlight-item">
+              <i data-lucide="shield-check"></i>
+              <span>HTTP-only JWT sessions & secure media uploads</span>
+            </div>
+            <div class="auth-highlight-item">
+              <i data-lucide="moon"></i>
+              <span>Adaptive light and dark themes across all devices</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="font-size:0.84rem;color:rgba(255,255,255,0.72);">
+          CodeAlpha Full Stack Development Internship · Task 2
+        </div>
+      </section>
+
+      <main class="auth-form-panel">
+        <div class="auth-card">
+          <div class="auth-card-header">
+            <h2>Welcome back</h2>
+            <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme">
+              <i data-lucide="moon"></i>
+            </button>
+          </div>
+          <p class="auth-subtitle">Sign in to your SocialConnect account</p>
+
+          <div id="auth-alert" class="auth-alert hidden" role="alert"></div>
+
+          <form id="login-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="identifier">Email or Username</label>
+              <input
+                id="identifier"
+                name="identifier"
+                type="text"
+                class="form-control"
+                placeholder="alex_mercer or email@example.com"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="password">Password</label>
+              <div class="password-field-wrap">
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  class="form-control"
+                  placeholder="Enter your password"
+                  autocomplete="current-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="password-toggle-btn"
+                  data-toggle-password="password"
+                  aria-label="Show or hide password"
+                >
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary auth-submit-btn">Sign In</button>
+          </form>
+
+          <div class="demo-box">
+            <div class="demo-box-header">
+              <strong>Demo Account (Seeded)</strong>
+              <button type="button" id="fill-demo-btn" class="btn btn-secondary btn-sm">
+                Fill Demo
+              </button>
+            </div>
+            <div>Username: <code>alex_mercer</code> · Password: <code>Demo@1234</code></div>
+          </div>
+
+          <p class="auth-switch">
+            New to SocialConnect? <a href="/register.html">Create an account</a>
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script src="/vendor/lucide/lucide.min.js"></script>
+    <script type="module" src="/js/auth.js"></script>
+  </body>
+</html>

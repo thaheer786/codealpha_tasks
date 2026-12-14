@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings · SocialConnect</title>
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body data-page="settings">
+    <header class="mobile-header">
+      <button type="button" id="mobile-menu-btn" class="icon-btn" aria-label="Open menu">
+        <i data-lucide="menu"></i>
+      </button>
+      <a href="/" class="mobile-header-brand">
+        <img src="/assets/logo.svg" alt="SocialConnect" />
+        <span>Settings</span>
+      </a>
+      <div class="mobile-header-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme">
+          <i data-lucide="moon"></i>
+        </button>
+      </div>
+    </header>
+    <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop"></div>
+
+    <div class="app-shell">
+      <aside class="left-sidebar">
+        <div>
+          <a href="/" class="brand-link">
+            <img class="brand-logo" src="/assets/logo.svg" alt="SocialConnect logo" />
+            <span class="brand-name">SocialConnect</span>
+          </a>
+
+          <nav class="sidebar-nav" aria-label="Primary Navigation">
+            <a href="/" class="nav-item">
+              <i data-lucide="home"></i>
+              <span class="nav-label">Home</span>
+            </a>
+            <a href="/explore.html" class="nav-item">
+              <i data-lucide="compass"></i>
+              <span class="nav-label">Explore</span>
+            </a>
+            <a href="/notifications.html" class="nav-item">
+              <i data-lucide="bell"></i>
+              <span class="nav-label">Notifications</span>
+              <span class="nav-badge hidden" data-unread-badge></span>
+            </a>
+            <a href="/bookmarks.html" class="nav-item">
+              <i data-lucide="bookmark"></i>
+              <span class="nav-label">Bookmarks</span>
+            </a>
+            <a href="/profile.html" class="nav-item" data-my-profile-link>
+              <i data-lucide="user"></i>
+              <span class="nav-label">Profile</span>
+            </a>
+            <a href="/settings.html" class="nav-item active">
+              <i data-lucide="settings"></i>
+              <span class="nav-label">Settings</span>
+            </a>
+          </nav>
+
+          <button type="button" class="btn btn-primary sidebar-cta" data-open-create-post>
+            <i data-lucide="plus"></i>
+            <span class="sidebar-cta-label">Create Post</span>
+          </button>
+        </div>
+
+        <div class="sidebar-footer">
+          <a id="sidebar-user-chip" href="/profile.html" class="sidebar-user-chip"></a>
+          <div class="sidebar-actions-row">
+            <button type="button" class="btn btn-ghost btn-sm" data-theme-toggle style="flex:1;">
+              <i data-lucide="moon"></i>
+              <span class="nav-label" data-theme-label>Light Mode</span>
+            </button>
+            <button type="button" class="btn btn-ghost btn-sm" data-logout-btn aria-label="Logout" style="color:var(--danger);">
+              <i data-lucide="log-out"></i>
+              <span class="nav-label">Logout</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-column">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Settings</h1>
+            <p class="page-subtitle">Appearance, account, and session preferences</p>
+          </div>
+        </div>
+
+        <section class="settings-card">
+          <h2 class="widget-title" style="margin-bottom:10px;">Account</h2>
+          <div id="settings-account-summary" class="settings-row"></div>
+        </section>
+
+        <section class="settings-card">
+          <h2 class="widget-title" style="margin-bottom:10px;">Appearance</h2>
+          <div class="settings-row">
+            <div>
+              <div style="font-weight:600;">Theme Mode</div>
+              <div style="color:var(--text-muted);font-size:0.86rem;">
+                Switch between clean light and low-glare dark surfaces
+              </div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-theme-toggle>
+              <i data-lucide="moon"></i>
+              <span data-theme-label>Light Mode</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="settings-card">
+          <h2 class="widget-title" style="margin-bottom:10px;">Security & Session</h2>
+          <div class="settings-row">
+            <div>
+              <div style="font-weight:600;">Active Session</div>
+              <div style="color:var(--text-muted);font-size:0.86rem;">
+                Protected with HTTP-only JWT cookies and CSRF token validation
+              </div>
+            </div>
+            <button type="button" class="btn btn-danger btn-sm" data-logout-btn>
+              <i data-lucide="log-out"></i> Sign Out
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <aside class="right-sidebar">
+        <div class="widget-card">
+          <div class="search-input-wrap">
+            <i data-lucide="search"></i>
+            <input type="search" id="sidebar-user-search" class="search-input" placeholder="Search users..." />
+          </div>
+          <div id="sidebar-search-results" class="search-dropdown hidden"></div>
+        </div>
+
+        <div class="widget-card">
+          <div class="widget-header">
+            <h2 class="widget-title">Suggested Users</h2>
+          </div>
+          <div id="suggested-users-list"></div>
+        </div>
+      </aside>
+    </div>
+
+    <button type="button" class="mobile-fab" data-open-create-post aria-label="Create post">
+      <i data-lucide="plus"></i>
+    </button>
+
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+      <a href="/" class="mobile-nav-link">
+        <i data-lucide="home"></i>
+        <span>Home</span>
+      </a>
+      <a href="/explore.html" class="mobile-nav-link">
+        <i data-lucide="compass"></i>
+        <span>Explore</span>
+      </a>
+      <a href="/notifications.html" class="mobile-nav-link">
+        <i data-lucide="bell"></i>
+        <span class="mobile-nav-badge hidden" data-unread-badge></span>
+        <span>Alerts</span>
+      </a>
+      <a href="/bookmarks.html" class="mobile-nav-link">
+        <i data-lucide="bookmark"></i>
+        <span>Saved</span>
+      </a>
+      <a href="/profile.html" class="mobile-nav-link" data-my-profile-link>
+        <i data-lucide="user"></i>
+        <span>Profile</span>
+      </a>
+    </nav>
+
+    <script src="/vendor/lucide/lucide.min.js"></script>
+    <script type="module" src="/js/feed.js"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg)"/>
+  <ellipse cx="200" cy="276" rx="135" ry="16" fill="#CBD5E1" opacity="0.5"/>
+  <path d="M62 184C62 162 84 152 126 152C168 152 184 168 182 194C180 226 156 244 122 244C88 244 62 216 62 184Z" fill="url(#lens)" stroke="#D97706" stroke-width="6"/>
+  <path d="M338 184C338 162 316 152 274 152C232 152 216 168 218 194C220 226 244 244 278 244C312 244 338 216 338 184Z" fill="url(#lens)" stroke="#D97706" stroke-width="6"/>
+  <path d="M180 172C192 164 208 164 220 172" stroke="#D97706" stroke-width="6" stroke-linecap="round"/>
+  <path d="M170 156H230" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+  <path d="M88 172L116 218" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.25"/>
+  <path d="M244 172L272 218" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.25"/>
+</svg>

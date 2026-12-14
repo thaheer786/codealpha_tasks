@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <defs>
+    <linearGradient id="card1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <circle cx="320" cy="240" r="210" fill="url(#glow)"/>
+  <rect x="110" y="70" width="380" height="330" rx="32" fill="#FFFFFF" fill-opacity="0.96" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="144" y="104" width="312" height="176" rx="20" fill="#EEF2FF"/>
+  <path d="M236 196C236 154 264 128 300 128C336 128 364 154 364 196" stroke="#1E293B" stroke-width="12" stroke-linecap="round"/>
+  <rect x="218" y="182" width="30" height="62" rx="15" fill="#0F172A"/>
+  <rect x="352" y="182" width="30" height="62" rx="15" fill="#0F172A"/>
+  <circle cx="233" cy="213" r="6" fill="#6366F1"/>
+  <circle cx="367" cy="213" r="6" fill="#6366F1"/>
+  <rect x="144" y="304" width="170" height="16" rx="8" fill="#0F172A"/>
+  <rect x="144" y="332" width="112" height="12" rx="6" fill="#94A3B8"/>
+  <rect x="348" y="302" width="108" height="44" rx="12" fill="url(#card1)"/>
+  <text x="402" y="329" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">$149.99</text>
+  <rect x="44" y="138" width="146" height="64" rx="16" fill="#0F172A"/>
+  <circle cx="74" cy="170" r="14" fill="#10B981" fill-opacity="0.2"/>
+  <path d="M68 170L72 174L80 166" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="98" y="166" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">Free COD</text>
+  <text x="98" y="183" fill="#94A3B8" font-family="sans-serif" font-size="10">Fast Delivery</text>
+  <rect x="416" y="294" width="152" height="68" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="438" y="322" fill="#0F172A" font-family="sans-serif" font-size="13" font-weight="700">4.9 ★ Rated</text>
+  <text x="438" y="341" fill="#64748B" font-family="sans-serif" font-size="11">12,000+ Orders</text>
+</svg>

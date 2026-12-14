@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaCart | Modern Online Shopping</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">&#10024; New Season Arrivals &middot; Free Cash on Delivery</span>
+          <h1 class="hero-title">Elevated Essentials for <span>Modern Living</span></h1>
+          <p class="hero-subtitle">
+            Discover curated electronics, minimalist fashion, home upgrades, and fitness gear crafted for everyday performance and timeless style.
+          </p>
+          <div class="hero-cta">
+            <a href="products.html" class="btn btn-primary btn-lg">Shop Collection</a>
+            <a href="#featured-section" class="btn btn-secondary btn-lg">Explore Featured</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>100%</strong>
+              <span>Authentic Products</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Free COD</strong>
+              <span>Cash on Delivery</span>
+            </div>
+            <div class="hero-stat">
+              <strong>24/7</strong>
+              <span>Order Tracking</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/images/hero-banner.svg" alt="NovaCart Featured Collection Banner" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Shop by Category</h2>
+            <p class="section-subtitle">Browse handpicked collections tailored to your lifestyle.</p>
+          </div>
+          <a href="products.html" class="btn btn-outline-primary btn-sm">View All Products &rarr;</a>
+        </div>
+        <div class="category-grid" id="categories-grid">
+          <div class="skeleton" style="height:92px;"></div>
+          <div class="skeleton" style="height:92px;"></div>
+          <div class="skeleton" style="height:92px;"></div>
+          <div class="skeleton" style="height:92px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section" id="featured-section" style="padding-top:16px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Customer favorites with top ratings and fast dispatch.</p>
+          </div>
+          <a href="products.html" class="btn btn-secondary btn-sm">Browse Catalog</a>
+        </div>
+        <div id="featured-error" class="alert alert-error" style="display:none;"></div>
+        <div class="product-grid" id="featured-products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Value Props Strip -->
+    <section class="section" style="padding-top:16px;">
+      <div class="container">
+        <div class="features-strip">
+          <div class="feature-box">
+            <h3>Cash on Delivery</h3>
+            <p>Shop with complete peace of mind and pay only when your package arrives at your doorstep.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Fast Order Processing</h3>
+            <p>Instant order ID confirmation and transparent real-time status updates from Pending to Delivered.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Quality Checked</h3>
+            <p>Every item in our catalog is curated and verified for durability, finish, and reliability.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Dedicated Support</h3>
+            <p>Need help with an order? Reach our customer team anytime at support@novacart.com.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
