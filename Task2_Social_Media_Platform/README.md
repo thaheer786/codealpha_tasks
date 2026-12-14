@@ -2,7 +2,7 @@
 
 A modern, responsive, full-stack mini social media platform built for **CodeAlpha Full Stack Development Internship — Task 2**.
 
-**Repository Name:** `CodeAlpha_SocialMediaPlatform`
+**Repository:** [`thaheer786/codealpha_tasks`](https://github.com/thaheer786/codealpha_tasks) (`Task2_Social_Media_Platform`)
 
 ---
 
@@ -93,7 +93,7 @@ Modern social platforms require cohesive integration between clean, accessible u
 ## Folder Structure
 
 ```text
-CodeAlpha_SocialMediaPlatform/
+Task2_Social_Media_Platform/
 ├── frontend/
 │   ├── index.html
 │   ├── login.html
@@ -132,7 +132,7 @@ CodeAlpha_SocialMediaPlatform/
 │   ├── server.js
 │   ├── package.json
 │   └── .env.example
-├── .gitignore
+├── .env.example
 └── README.md
 ```
 
@@ -178,8 +178,8 @@ CodeAlpha_SocialMediaPlatform/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/CodeAlpha_SocialMediaPlatform.git
-   cd CodeAlpha_SocialMediaPlatform/backend
+   git clone https://github.com/thaheer786/codealpha_tasks.git
+   cd codealpha_tasks/Task2_Social_Media_Platform/backend
    ```
 2. Install backend dependencies:
    ```bash
@@ -247,9 +247,9 @@ npm test
 2. Copy `Cloud Name`, `API Key`, and `API Secret` into your Render environment variables (`CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`) for persistent cloud image hosting.
 
 ### 3. Render (Express + Static Frontend)
-1. Push `CodeAlpha_SocialMediaPlatform` to GitHub.
+1. Push `codealpha_tasks` to GitHub.
 2. Create a new **Web Service** on [Render](https://render.com/) connected to your repository.
-3. Set **Root Directory** to `backend`.
+3. Set **Root Directory** to `Task2_Social_Media_Platform/backend`.
 4. Set **Build Command** to `npm install`.
 5. Set **Start Command** to `npm start`.
 6. Add production environment variables:

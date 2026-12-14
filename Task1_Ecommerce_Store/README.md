@@ -99,9 +99,9 @@ Task1_Ecommerce_Store/
 │   ├── app.js                  # Express app configuration & static hosting
 │   ├── server.js               # Server entry point
 │   ├── seed.js                 # Database seeder script
-│   ├── .env.example            # Environment variable template
+│   ├── .env.example            # Backend environment variable template
 │   └── package.json
-├── .gitignore
+├── .env.example                # Environment variable template
 └── README.md
 ```
 
